@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Creational Patterns/" />
+  <Folder Name="/Creational Patterns/Abstract Factory/">
+    <Project Path="Creational Patterns/Abstract Factory/RefactoringGuru.AbstractFactory/RefactoringGuru.AbstractFactory.csproj" Id="5b8450cc-a52e-40e9-bfa0-79c43ec67a84" />
+  </Folder>
+  <Folder Name="/Creational Patterns/Builder/">
+    <Project Path="Creational Patterns/Builder/RefactoringGuru.Builder/RefactoringGuru.Builder.csproj" Id="a1bbf0ba-094c-4d32-ae4b-8a2cffc0f8fc" />
+  </Folder>
+  <Folder Name="/Creational Patterns/Factory Method/">
+    <Project Path="Creational Patterns/Factory Method/RefactoringGuru.FactoryMethod/RefactoringGuru.FactoryMethod.csproj" Id="061bcf31-c91b-4759-81f6-fcb3e2a3800e" />
+  </Folder>
+  <Folder Name="/Creational Patterns/Prototype/">
+    <Project Path="Creational Patterns/Prototype/RefactoringGuru.Prototype/RefactoringGuru.Prototype.csproj" Id="42e4d82a-82f4-4e1a-ae1a-02058a469e0e" />
+  </Folder>
+  <Folder Name="/Creational Patterns/Singleton/">
+    <Project Path="Creational Patterns/Singleton/RefactoringGuru.Singleton/RefactoringGuru.Singleton.csproj" Id="27f67769-707b-42d5-b201-de71e2e9d2d6" />
+  </Folder>
+</Solution>
