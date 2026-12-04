@@ -1,4 +1,4 @@
-﻿namespace RefactoringGuru.Prototype;
+namespace ATBooks.DesignPatterns.Creational.Prototype.RefactoringGuru;
 class Person
 {
     public int Age;

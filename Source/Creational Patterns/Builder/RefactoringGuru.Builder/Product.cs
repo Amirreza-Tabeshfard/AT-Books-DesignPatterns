@@ -1,4 +1,4 @@
-﻿namespace RefactoringGuru.Builder;
+namespace ATBooks.DesignPatterns.Creational.Builder.RefactoringGuru;
 class Product
 {
     private List<object> _parts = new List<object>();

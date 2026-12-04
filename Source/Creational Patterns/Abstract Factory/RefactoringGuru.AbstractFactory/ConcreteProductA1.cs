@@ -1,4 +1,4 @@
-﻿namespace RefactoringGuru.AbstractFactory;
+namespace ATBooks.DesignPatterns.Creational.AbstractFactory.RefactoringGuru;
 class ConcreteProductA1 : IAbstractProductA
 {
     public string UsefulFunctionA()

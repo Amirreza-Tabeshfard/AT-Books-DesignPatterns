@@ -1,4 +1,4 @@
-﻿namespace RefactoringGuru.FactoryMethod;
+namespace ATBooks.DesignPatterns.Creational.FactoryMethod.RefactoringGuru;
 abstract class Creator
 {
     public abstract IProduct FactoryMethod();

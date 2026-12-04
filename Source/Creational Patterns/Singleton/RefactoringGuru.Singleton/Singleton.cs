@@ -1,4 +1,4 @@
-﻿namespace RefactoringGuru.Singleton;
+namespace ATBooks.DesignPatterns.Creational.Singleton.RefactoringGuru;
 sealed class Singleton
 {
     private Singleton() { }

@@ -1,4 +1,4 @@
-﻿using RefactoringGuru.Singleton;
+using ATBooks.DesignPatterns.Creational.Singleton.RefactoringGuru;
 
 Singleton s1 = Singleton.GetInstance();
 Singleton s2 = Singleton.GetInstance();

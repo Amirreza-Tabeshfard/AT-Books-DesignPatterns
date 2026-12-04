@@ -1,4 +1,4 @@
-﻿namespace RefactoringGuru.AbstractFactory;
+namespace ATBooks.DesignPatterns.Creational.AbstractFactory.RefactoringGuru;
 class Client
 {
     public void Main()

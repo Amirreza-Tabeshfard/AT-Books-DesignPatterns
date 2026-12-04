@@ -1,4 +1,4 @@
-﻿namespace RefactoringGuru.Builder;
+namespace ATBooks.DesignPatterns.Creational.Builder.RefactoringGuru;
 class ConcreteBuilder : IBuilder
 {
     private Product _product = new Product();

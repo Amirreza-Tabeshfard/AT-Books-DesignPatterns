@@ -1,4 +1,4 @@
-﻿using RefactoringGuru.Prototype;
+using ATBooks.DesignPatterns.Creational.Prototype.RefactoringGuru;
 
 static void DisplayValues(Person p)
 {

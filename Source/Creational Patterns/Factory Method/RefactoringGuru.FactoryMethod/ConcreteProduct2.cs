@@ -1,4 +1,4 @@
-﻿namespace RefactoringGuru.FactoryMethod;
+namespace ATBooks.DesignPatterns.Creational.FactoryMethod.RefactoringGuru;
 class ConcreteProduct2 : IProduct
 {
     public string Operation()

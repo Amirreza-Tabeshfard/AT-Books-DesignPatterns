@@ -1,4 +1,4 @@
-﻿namespace RefactoringGuru.Builder;
+namespace ATBooks.DesignPatterns.Creational.Builder.RefactoringGuru;
 public interface IBuilder
 {
     void BuildPartA();

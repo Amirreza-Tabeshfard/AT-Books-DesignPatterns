@@ -1,18 +1,68 @@
 <Solution>
   <Folder Name="/Creational Patterns/" />
   <Folder Name="/Creational Patterns/Abstract Factory/">
+    <Project Path="Creational Patterns/Abstract Factory/BreakfastCombo/BreakfastCombo.csproj" Id="d5230826-a7a4-4429-bf09-dd23195a9e49" />
+    <Project Path="Creational Patterns/Abstract Factory/CarParts/CarParts.csproj" Id="a6aaf652-8852-4565-b0d9-d1ac9695ff60" />
+    <Project Path="Creational Patterns/Abstract Factory/CrossPlatformUI/CrossPlatformUI.csproj" Id="69f7922c-d68d-47dc-94ea-38b2ab867b2f" />
+    <Project Path="Creational Patterns/Abstract Factory/FurnitureSet/FurnitureSet.csproj" Id="16aab84e-f27f-4de6-90b5-fee46004cd8c" />
+    <Project Path="Creational Patterns/Abstract Factory/GamingAccessories/GamingAccessories.csproj" Id="d3082dd8-e3d8-4a93-b3c4-ade5936465e0" />
+    <Project Path="Creational Patterns/Abstract Factory/MobileChargingKit/MobileChargingKit.csproj" Id="9ac5078b-d135-4fa4-87d2-4c88db59eaa1" />
+    <Project Path="Creational Patterns/Abstract Factory/OfficeEquipment/OfficeEquipment.csproj" Id="88436ace-244e-42c5-b3fe-500c4e5ecc21" />
+    <Project Path="Creational Patterns/Abstract Factory/PetCareKit/PetCareKit.csproj" Id="43e2fe9e-9b68-4e8a-a9b5-ebb92e420bef" />
+    <Project Path="Creational Patterns/Abstract Factory/SmartHomeKit/SmartHomeKit.csproj" Id="e88b1085-73e1-4d8d-80d6-63b95a10452b" />
+    <Project Path="Creational Patterns/Abstract Factory/TravelPackage/TravelPackage.csproj" Id="b16c3c96-f409-4244-a5d1-36d90ce0e0d5" />
     <Project Path="Creational Patterns/Abstract Factory/RefactoringGuru.AbstractFactory/RefactoringGuru.AbstractFactory.csproj" Id="5b8450cc-a52e-40e9-bfa0-79c43ec67a84" />
   </Folder>
   <Folder Name="/Creational Patterns/Builder/">
+    <Project Path="Creational Patterns/Builder/BurgerMeal/BurgerMeal.csproj" Id="84430fd3-7c16-4985-816c-526db4f20d5d" />
+    <Project Path="Creational Patterns/Builder/CoffeeOrder/CoffeeOrder.csproj" Id="1d1b22e5-7924-4761-808f-68c73b7f38f7" />
+    <Project Path="Creational Patterns/Builder/EmailMessage/EmailMessage.csproj" Id="d4c423a7-fb80-48e7-93fb-76511c72ed52" />
+    <Project Path="Creational Patterns/Builder/EventPlan/EventPlan.csproj" Id="7dfb5e7b-a8c8-499a-beb0-768646bc0284" />
+    <Project Path="Creational Patterns/Builder/GamingPC/GamingPC.csproj" Id="83be9cc1-3500-401d-98e4-efdf14a9ea54" />
+    <Project Path="Creational Patterns/Builder/HousePlan/HousePlan.csproj" Id="18d807bd-5303-4fe8-b519-13558f7f6ba5" />
+    <Project Path="Creational Patterns/Builder/OnlineOrder/OnlineOrder.csproj" Id="e384c5d0-4755-4f07-a2b0-abe9a09ffa63" />
+    <Project Path="Creational Patterns/Builder/PizzaOrder/PizzaOrder.csproj" Id="a23f1c31-67e7-43bc-8c72-dbb60ac82903" />
+    <Project Path="Creational Patterns/Builder/TravelItinerary/TravelItinerary.csproj" Id="c75d8de6-1542-4ac7-91f2-3dd188ed552b" />
+    <Project Path="Creational Patterns/Builder/WeeklyMealPlan/WeeklyMealPlan.csproj" Id="ede0026f-188f-4313-a75d-689f3422bd82" />
     <Project Path="Creational Patterns/Builder/RefactoringGuru.Builder/RefactoringGuru.Builder.csproj" Id="a1bbf0ba-094c-4d32-ae4b-8a2cffc0f8fc" />
   </Folder>
   <Folder Name="/Creational Patterns/Factory Method/">
+    <Project Path="Creational Patterns/Factory Method/CoffeeBeverage/CoffeeBeverage.csproj" Id="7fdf3933-49cf-40c5-b429-de6fcf7dca0f" />
+    <Project Path="Creational Patterns/Factory Method/DeliveryService/DeliveryService.csproj" Id="ba392655-6083-42db-b2e8-5249ebfc8f0a" />
+    <Project Path="Creational Patterns/Factory Method/DocumentExporter/DocumentExporter.csproj" Id="d400a048-443e-4634-8aab-d60488ce0003" />
+    <Project Path="Creational Patterns/Factory Method/FileStorage/FileStorage.csproj" Id="94a57f89-eceb-43dd-aba5-4295e77035de" />
+    <Project Path="Creational Patterns/Factory Method/ImageDecoder/ImageDecoder.csproj" Id="a859ee01-257c-46ca-ab76-10a11181a6ec" />
+    <Project Path="Creational Patterns/Factory Method/NotificationSender/NotificationSender.csproj" Id="8201af6b-1d01-4cea-8e88-51de225d1431" />
+    <Project Path="Creational Patterns/Factory Method/ReceiptFormatter/ReceiptFormatter.csproj" Id="b9c9ce02-3698-4a36-80bd-48781749466f" />
+    <Project Path="Creational Patterns/Factory Method/ReportGenerator/ReportGenerator.csproj" Id="96a9be91-135d-4e2b-a9b8-3ffca0261ead" />
+    <Project Path="Creational Patterns/Factory Method/SupportTicketParser/SupportTicketParser.csproj" Id="36b6e47e-d9b3-46bf-adb7-c1439577fc41" />
+    <Project Path="Creational Patterns/Factory Method/TransportTicket/TransportTicket.csproj" Id="8a98e8dd-f6c2-4888-84c5-289a1f0ad5bb" />
     <Project Path="Creational Patterns/Factory Method/RefactoringGuru.FactoryMethod/RefactoringGuru.FactoryMethod.csproj" Id="061bcf31-c91b-4759-81f6-fcb3e2a3800e" />
   </Folder>
   <Folder Name="/Creational Patterns/Prototype/">
+    <Project Path="Creational Patterns/Prototype/CalendarEvent/CalendarEvent.csproj" Id="094feeb4-cef2-474b-8163-96f96d3585e8" />
+    <Project Path="Creational Patterns/Prototype/EmailDraft/EmailDraft.csproj" Id="38524608-1a73-4cc6-a22d-dbc2e3c69ce6" />
+    <Project Path="Creational Patterns/Prototype/FormTemplate/FormTemplate.csproj" Id="b074c64a-9320-4d2a-b52f-d5f031a683f6" />
+    <Project Path="Creational Patterns/Prototype/GameCharacter/GameCharacter.csproj" Id="cdca493f-745b-4cc1-8cc4-66281434ce3b" />
+    <Project Path="Creational Patterns/Prototype/InvoiceTemplate/InvoiceTemplate.csproj" Id="c71c306f-6ccb-42be-8bb1-308dd35e58c7" />
+    <Project Path="Creational Patterns/Prototype/PresentationSlide/PresentationSlide.csproj" Id="ef44b988-5f84-4000-875e-0e7463cb67d9" />
+    <Project Path="Creational Patterns/Prototype/ProductListing/ProductListing.csproj" Id="1fb8b7ca-769c-4bff-9c0b-4cbdbe8fcb81" />
+    <Project Path="Creational Patterns/Prototype/Recipe/Recipe.csproj" Id="e2f8185f-4834-4cd4-b923-e2eadfb48216" />
+    <Project Path="Creational Patterns/Prototype/ResumeTemplate/ResumeTemplate.csproj" Id="b1a59008-f1fe-4df2-a92a-a3791932e127" />
+    <Project Path="Creational Patterns/Prototype/TravelBooking/TravelBooking.csproj" Id="3e6606e6-900f-45df-ab5e-775adc72b370" />
     <Project Path="Creational Patterns/Prototype/RefactoringGuru.Prototype/RefactoringGuru.Prototype.csproj" Id="42e4d82a-82f4-4e1a-ae1a-02058a469e0e" />
   </Folder>
   <Folder Name="/Creational Patterns/Singleton/">
     <Project Path="Creational Patterns/Singleton/RefactoringGuru.Singleton/RefactoringGuru.Singleton.csproj" Id="27f67769-707b-42d5-b201-de71e2e9d2d6" />
+    <Project Path="Creational Patterns/Singleton/AppLogger/AppLogger.csproj" Id="328cd838-bc47-4637-803a-413ab7a31155" />
+    <Project Path="Creational Patterns/Singleton/AppSettings/AppSettings.csproj" Id="541dab37-d8da-4708-93da-ccd271dc15df" />
+    <Project Path="Creational Patterns/Singleton/FeatureFlags/FeatureFlags.csproj" Id="b8ea5288-8f01-494c-a62e-716bcc5ec1ad" />
+    <Project Path="Creational Patterns/Singleton/GameSession/GameSession.csproj" Id="85937b03-12aa-407f-a645-f6b37b926d17" />
+    <Project Path="Creational Patterns/Singleton/MemoryCache/MemoryCache.csproj" Id="03de915a-6329-4863-abdf-d7e4ca514877" />
+    <Project Path="Creational Patterns/Singleton/NotificationCenter/NotificationCenter.csproj" Id="ebeca897-25e7-48a5-b764-446e5603f1f8" />
+    <Project Path="Creational Patterns/Singleton/OrderNumberGenerator/OrderNumberGenerator.csproj" Id="1eeaa180-8744-4043-87eb-ba05877343e6" />
+    <Project Path="Creational Patterns/Singleton/PrintQueue/PrintQueue.csproj" Id="ed8c4d7c-848f-417c-91ec-8ecde71e6d12" />
+    <Project Path="Creational Patterns/Singleton/StoreInventory/StoreInventory.csproj" Id="860b973d-2a50-4507-a007-5cc7b41265ad" />
+    <Project Path="Creational Patterns/Singleton/ThemeManager/ThemeManager.csproj" Id="0a6f813a-ef9e-4b31-af04-0059d84c99fb" />
   </Folder>
 </Solution>
